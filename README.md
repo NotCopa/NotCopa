@@ -2,7 +2,7 @@
 
 # Hi , i'm NoCoPa 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=1400&color=818CF8&center=true&vCenter=true&width=560&height=55&lines=Minecraft+server+developer;Currently+building+Voltaryon;Turning+ideas+into+playable+experiences." alt="Minecraft server developer · Currently building VantaMC · Turning ideas into playable experiences." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=1400&color=818CF8&center=true&vCenter=true&width=560&height=55&lines=Minecraft+server+developer;Currently+building+VantaMC;Turning+ideas+into+playable+experiences." alt="Minecraft server developer · Currently building VantaMC · Turning ideas into playable experiences." />
 
 **16 years old · Iran 🇮🇷 :( · VibeCode & Minecraft Devs**
 
